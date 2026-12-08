@@ -1,10 +1,10 @@
-library(reviewStudioR)
+library(revstudR)
 # Constructed demonstration only; separate accounts test authorization, not human validation.
 # Call with three separately supplied clients. No credential is created or copied here.
 run_three_person_demo <- function(lead, first, second, mode = c("classical", "rsr")) {
   mode <- match.arg(mode)
   actors <- list(lead, first, second)
-  identities <- vapply(actors, function(x) reviewStudioR::rs_metadata(reviewStudioR::rs_projects(x))$user, character(1))
+  identities <- vapply(actors, function(x) revstudR::rs_metadata(revstudR::rs_projects(x))$user, character(1))
   if (anyDuplicated(identities)) stop("Supply three distinct authorized accounts.")
   fix <- data.frame(id = c("A1","R","A2","B1"),
                     kind = c("primary","review","companion","primary"),

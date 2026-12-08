@@ -1,4 +1,4 @@
-# reviewStudioR <img src="man/figures/logo.png" align="right" width="150" alt="reviewStudioR hex: connected source documents" />
+# revstudR <img src="man/figures/logo.png" align="right" width="150" alt="revstudR hex: connected source documents" />
 
 An R client and native Shiny workbench for auditable classical and recursive evidence reviews. Review Studio owns the corpus, scientific rules, account permissions and event history. R preserves typed snapshots and provides the same explicit operations to scripts and reviewers.
 
@@ -6,26 +6,26 @@ This is a development release. Synthetic verification demonstrates software beha
 
 ## Install and connect
 
-    install.packages("reviewStudioR", repos = c(
+    install.packages("revstudR", repos = c(
       CTTIR = "https://cttir.r-universe.dev",
       CRAN = "https://cloud.r-project.org"
     ))
 
 For a locally built source distribution:
 
-    R CMD INSTALL reviewStudioR_0.0.0.9000.tar.gz
+    R CMD INSTALL revstudR_0.0.0.9002.tar.gz
 
 An independently operated compatible Review Studio backend is required for live work. Package loading and the offline example need no service. Create a client with your assigned personal token:
 
-    library(reviewStudioR)
+    library(revstudR)
     client <- rs_connect("http://127.0.0.1:8020", Sys.getenv("REVIEW_TOKEN"))
     rs_health(client)
     rs_projects(client)
 
 The optional native app uses the same exported client:
 
-    reviewStudioR::run_review_studio("http://127.0.0.1:8020")
-    app <- reviewStudioR::review_studio_app()  # headless app factory
+    revstudR::run_review_studio("http://127.0.0.1:8020")
+    app <- revstudR::review_studio_app()  # headless app factory
 
 Install shiny and optionally bslib for the workbench. Tokens remain session-local; backend provider credentials never enter the browser. Use HTTPS for a remote origin or an SSH loopback tunnel.
 

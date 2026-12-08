@@ -135,7 +135,7 @@ print.rs_client <- function(x, ...) {
   req <- httr2::req_options(req, followlocation = FALSE, unrestricted_auth = FALSE,
                             connecttimeout = min(10, client$timeout))
   req <- httr2::req_timeout(req, client$timeout)
-  req <- httr2::req_headers(req, Accept = expected, `User-Agent` = "reviewStudioR/0.0.0.9001")
+  req <- httr2::req_headers(req, Accept = expected, `User-Agent` = "revstudR/0.0.0.9002")
   if (!public) req <- httr2::req_auth_bearer_token(req, entry$token)
   if (length(query)) req <- do.call(httr2::req_url_query, c(list(req), query))
   if (method == "POST") {

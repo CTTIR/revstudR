@@ -1,5 +1,5 @@
 # HTTP-only reconstruction of the paper's synthetic graph, using three distinct actors.
-library(reviewStudioR)
+library(revstudR)
 actors <- lapply(c("LEAD", "FIRST", "SECOND"), function(x)
   rs_connect(Sys.getenv("REVIEW_TEST_URL"), Sys.getenv(paste0("REVIEW_TEST_", x))))
 lead <- actors[[1]]

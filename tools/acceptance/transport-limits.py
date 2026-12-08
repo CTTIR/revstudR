@@ -1,7 +1,7 @@
 """Check the installed R client against real bounded and oversized HTTP streams.
 
 Uses loopback synthetic responses only. Requires Rscript and an installed
-reviewStudioR; set R_LIBS to select the package library being verified.
+revstudR; set R_LIBS to select the package library being verified.
 """
 import json
 import subprocess
@@ -65,8 +65,8 @@ def main():
             server.daemon_threads=True;server.mode=mode;server.sent=0;server.stop=threading.Event()
             threading.Thread(target=server.serve_forever,daemon=True).start();servers.append(server)
         source=r'''
-library(reviewStudioR)
-cat("Testing installed reviewStudioR",as.character(utils::packageVersion("reviewStudioR")),"\n")
+library(revstudR)
+cat("Testing installed revstudR",as.character(utils::packageVersion("revstudR")),"\n")
 urls <- commandArgs(TRUE)
 check_error <- function(expr) {
   error <- tryCatch({force(expr); NULL}, error=identity)

@@ -10,7 +10,7 @@ vignette: >
 The Recursive Saturation Review (RSR) shares the source provenance, two role decisions and study linkage of the classical workflow. The difference is the registered expansion policy. This is a methods proposal and software implementation; it does not establish exhaustive retrieval or empirical superiority.
 
 ```{r}
-spec <- reviewStudioR::rs_protocol("Fictional gait training", mode = "rsr",
+spec <- revstudR::rs_protocol("Fictional gait training", mode = "rsr",
   cutoff = "2021-12-31", narrow = "Trials of gait training",
   broad = "Gait rehabilitation",
   seed_rule = "Inspect originals, companions and overlapping reviews",

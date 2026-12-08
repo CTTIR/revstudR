@@ -1,4 +1,4 @@
-url: https://cttir.github.io/reviewStudioR/
+url: https://cttir.github.io/revstudR/
 template:
   package: themakR
   math-rendering: mathml
@@ -9,7 +9,7 @@ template:
 development:
   mode: auto
 home:
-  title: reviewStudioR
+  title: revstudR
   description: Auditable classical and recursive evidence review workflows.
 articles:
 - title: Conduct a review
@@ -21,5 +21,5 @@ articles:
 reference:
 - title: Client, snapshots and review operations
   contents:
-  - reviewStudioR-api
+  - revstudR-api
 llm-docs: false

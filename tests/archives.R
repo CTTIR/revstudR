@@ -10,7 +10,7 @@ assert_contract <- function(...) {
   invisible(NULL)
 }
 
-library(reviewStudioR)
+library(revstudR)
 
 local({
   if (!nzchar(Sys.which("zip"))) {
@@ -21,7 +21,7 @@ local({
   dir.create(folder)
   original <- setwd(folder)
   on.exit({setwd(original); unlink(folder, recursive=TRUE)}, add=TRUE)
-  json <- getFromNamespace(".rs_json", "reviewStudioR")
+  json <- getFromNamespace(".rs_json", "revstudR")
   hash <- function(x) unclass(as.character(openssl::sha256(charToRaw(x))))
   corpus <- "{}"
   event <- list(actor="fixture", data=stats::setNames(list(),character()), op="create",

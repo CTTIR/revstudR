@@ -141,7 +141,7 @@ rs_verify_release <- function(path, event_chain = FALSE, python = Sys.which("pyt
     .rs_abort("Release member digest mismatch.", "rs_integrity_error")
   if (event_chain) {
     if (!nzchar(python)) .rs_abort("Install Python 3 to verify the canonical event chain.", "rs_dependency_error")
-    script <- system.file("python", "verify_release.py", package = "reviewStudioR", mustWork = TRUE)
+    script <- system.file("python", "verify_release.py", package = "revstudR", mustWork = TRUE)
     result <- suppressWarnings(system2(python, c(shQuote(script), shQuote(normalizePath(path))), stdout = TRUE, stderr = TRUE))
     if (!is.null(attr(result, "status"))) .rs_abort("Canonical event chain verification failed.", "rs_integrity_error")
   }

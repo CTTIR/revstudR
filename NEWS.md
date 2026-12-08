@@ -1,3 +1,10 @@
+# revstudR 0.0.0.9002
+
+* Renamed the package from reviewStudioR to revstudR, in line with the CTTIR
+  package naming convention. Function names, the API and the Review Studio
+  service contract are unchanged; replace `library(reviewStudioR)` and
+  `reviewStudioR::` with `library(revstudR)` and `revstudR::`.
+
 # reviewStudioR 0.0.0.9001
 
 * Enforced response limits during streaming, including chunked and compressed responses.
