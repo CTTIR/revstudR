@@ -1,4 +1,4 @@
-library(reviewStudioR)
+library(revstudR)
 env <- function(name) {
   x <- Sys.getenv(paste0("REVIEW_TEST_", name))
   if (!nzchar(x)) stop("Missing required acceptance environment variable: ", name)

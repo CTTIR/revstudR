@@ -1,5 +1,5 @@
 # This executable is supplied by the kit and tests the installed package against real HTTP.
-library(reviewStudioR)
+library(revstudR)
 url <- Sys.getenv("REVIEW_TEST_URL")
 client <- function(who) {
   token <- Sys.getenv(paste0("REVIEW_TEST_", who))

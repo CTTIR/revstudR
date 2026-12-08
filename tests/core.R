@@ -10,7 +10,7 @@ assert_contract <- function(...) {
   invisible(NULL)
 }
 
-library(reviewStudioR)
+library(revstudR)
 invalid <- function(expr, class = "rs_validation_error") {
   error <- tryCatch({force(expr); NULL}, error = identity)
   assert_contract(inherits(error, class))
@@ -49,8 +49,8 @@ spec <- rs_protocol("UTF-8: Prüfung", "rsr", cutoff = "2026-01-01", narrow = "C
 assert_contract(spec$backward == "recursive", identical(unclass(spec$members), "0001"))
 invalid(rs_protocol("x", cutoff = "2026-02-31", narrow = "n", broad = "b", seed_rule = "s",
   synthesis = "s", sources = "s", reasons = "r"))
-json <- getFromNamespace(".rs_json", "reviewStudioR")
-object <- getFromNamespace(".rs_object", "reviewStudioR")
+json <- getFromNamespace(".rs_json", "revstudR")
+object <- getFromNamespace(".rs_object", "revstudR")
 assert_contract(identical(json(object(list())), "{}"), grepl('"members":\\["0001"\\]', json(unclass(spec))))
 invalid(json(list(value = Inf)))
 invalid(json(list(value = NaN)))

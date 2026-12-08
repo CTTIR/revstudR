@@ -12,7 +12,7 @@ This article uses a **fictional gait-training review**. Offline values are label
 A protocol separates the clinical question from the discovery question. It names every source and exclusion code before screening.
 
 ```{r}
-library(reviewStudioR)
+library(revstudR)
 protocol <- rs_protocol(
   title = "Fictional gait training", mode = "classical", backward = "one_pass",
   cutoff = "2021-12-31", narrow = "Trials of gait training",

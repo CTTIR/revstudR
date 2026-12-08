@@ -1,4 +1,4 @@
-\name{reviewStudioR-api}
+\name{revstudR-api}
 \alias{review_studio_app}
 \alias{rs_add_edge}
 \alias{rs_adjudicate}

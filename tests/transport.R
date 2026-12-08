@@ -10,7 +10,7 @@ assert_contract <- function(...) {
   invisible(NULL)
 }
 
-library(reviewStudioR)
+library(revstudR)
 mock <- httr2::with_mocked_responses
 response <- function(code = 200L, body = '{"status":"ok"}', type = "application/json")
   httr2::response(status_code = code, headers = list("content-type" = type), body = charToRaw(body))

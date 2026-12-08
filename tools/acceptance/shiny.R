@@ -1,4 +1,4 @@
-library(reviewStudioR)
+library(revstudR)
 if (!requireNamespace("shinytest2", quietly = TRUE) || !requireNamespace("chromote", quietly = TRUE))
   stop("Shiny acceptance requires shinytest2, chromote and a working Chromium browser.")
 Sys.setenv(NOT_CRAN = "true", SHINYTEST2_APP_DRIVER_TEST_ON_CRAN = "true")
@@ -22,7 +22,7 @@ invisible(send(rs_import_records, run = "D", rows = list(list(report = "A", titl
 invisible(send(rs_finish_run, run = "D", count = 1L, status = "done"))
 app_dir <- tempfile("shiny-acceptance-")
 dir.create(app_dir)
-writeLines("reviewStudioR::review_studio_app(Sys.getenv('REVIEW_TEST_URL'))", file.path(app_dir, "app.R"))
+writeLines("revstudR::review_studio_app(Sys.getenv('REVIEW_TEST_URL'))", file.path(app_dir, "app.R"))
 apps <- list()
 cleanup <- function() {
   for (app in apps) try(app$stop(), silent = TRUE)

@@ -235,7 +235,7 @@ review_studio_app <- function(url = "http://127.0.0.1:8020") {
       args <- c(list(client = state$client, pid = state$pid), data,
         list(revision = rs_metadata(state$snapshot)$revision, request_id = rs_request_id()))
       state$pending <- list(fun = fun, args = args, epoch = state$epoch)
-      do.call(getExportedValue("reviewStudioR", fun), args)
+      do.call(getExportedValue("revstudR", fun), args)
       state$pending <- NULL; refresh_state()
     }
     ctx <- list(state = state, perform = perform, mutate = mutate)
@@ -282,7 +282,7 @@ review_studio_app <- function(url = "http://127.0.0.1:8020") {
     shiny::observeEvent(input$retry, perform(function() {
       pending <- state$pending
       if (is.null(pending) || !identical(pending$epoch, state$epoch)) .rs_abort("No pending write for this project.")
-      do.call(getExportedValue("reviewStudioR", pending$fun), pending$args)
+      do.call(getExportedValue("revstudR", pending$fun), pending$args)
       state$pending <- NULL; refresh_state()
     }))
     shiny::observeEvent(input$create, perform(function() {
