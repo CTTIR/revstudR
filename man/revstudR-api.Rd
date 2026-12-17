@@ -103,7 +103,8 @@ rs_freeze_forward(client, pid, ..., revision, request_id = rs_request_id())
 
 rs_health(client)
 
-rs_import_file(client, pid, path, run, format = c("csv", "ris", "nbib", "bib"), revision, request_id = rs_request_id())
+rs_import_file(client, pid, path, run, format = c("csv", "ris", "nbib",
+    "bib"), revision, request_id = rs_request_id())
 
 rs_import_records(client, pid, ..., revision, request_id = rs_request_id())
 
@@ -123,13 +124,14 @@ rs_payload(x)
 
 rs_project_state(client, pid)
 
-rs_projection(x, collection = c("occurrences", "runs", "obligations", "links", "results", "assessments",
-    "jobs", "suggestions"), verified_only = FALSE)
+rs_projection(x, collection = c("occurrences", "runs", "obligations",
+    "links", "results", "assessments", "jobs", "suggestions"), verified_only = FALSE)
 
 rs_projects(client)
 
-rs_protocol(title, mode = c("classical", "rsr"), backward = c("none", "one_pass"), cutoff, narrow,
-    broad, seed_rule, synthesis, sources, reasons, members = character(), cloud = FALSE, review_process = c("human_dual",
+rs_protocol(title, mode = c("classical", "rsr"), backward = c("none",
+    "one_pass"), cutoff, narrow, broad, seed_rule, synthesis, sources,
+    reasons, members = character(), cloud = FALSE, review_process = c("human_dual",
         "automated_demonstration"))
 
 rs_record_gap(client, pid, ..., revision, request_id = rs_request_id())
@@ -152,7 +154,8 @@ rs_set_rights(client, pid, ..., revision, request_id = rs_request_id())
 
 rs_split_record(client, pid, ..., revision, request_id = rs_request_id())
 
-rs_upload_pdf(client, pid, path, report, name = basename(path), revision, request_id = rs_request_id())
+rs_upload_pdf(client, pid, path, report, name = basename(path), revision,
+    request_id = rs_request_id())
 
 rs_validate(x)
 
@@ -166,8 +169,8 @@ rs_vote(client, pid, ..., revision, request_id = rs_request_id())
 
 rs_wait_job(client, pid, job, timeout = 120, interval = 0.5)
 
-run_review_studio(url = "http://127.0.0.1:8020", host = "127.0.0.1", port = NULL, launch.browser = interactive(),
-    ...)
+run_review_studio(url = "http://127.0.0.1:8020", host = "127.0.0.1",
+    port = NULL, launch.browser = interactive(), ...)
 }
 \arguments{
 \item{url}{Explicit service origin; HTTP is limited to loopback.}

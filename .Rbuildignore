@@ -9,3 +9,5 @@
 ^SECURITY\.md$
 ^CITATION\.cff$
 ^LICENSE\.md$
+^cran-comments\.md$
+^pkgdown$

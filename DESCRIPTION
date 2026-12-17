@@ -1,8 +1,8 @@
 Package: revstudR
 Type: Package
 Title: Auditable Classical and Recursive Evidence Review Workflows
-Version: 0.0.0.9002
-Authors@R: person("R.", "Heller", email = "58561665+r-heller@users.noreply.github.com",
+Version: 0.1.0
+Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
     role = c("aut", "cre", "cph"))
 Description: Provides an authenticated client and an optional native 'Shiny'
     workbench for the Review Studio service. Classical and recursive citation
@@ -17,6 +17,7 @@ Depends: R (>= 4.1.0)
 Imports: cli, httr2 (>= 1.2.0), jsonlite, openssl, stats, utils, tools
 Suggests: shiny (>= 1.8.0), bslib, knitr, rmarkdown, pkgdown,
     themakR, shinytest2, chromote
+Additional_repositories: https://cttir.r-universe.dev
 VignetteBuilder: knitr
 URL: https://github.com/CTTIR/revstudR, https://cttir.github.io/revstudR/
 BugReports: https://github.com/CTTIR/revstudR/issues
