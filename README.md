@@ -13,7 +13,7 @@ This is a development release. Synthetic verification demonstrates software beha
 
 For a locally built source distribution:
 
-    R CMD INSTALL revstudR_0.0.0.9002.tar.gz
+    R CMD INSTALL revstudR_0.1.0.tar.gz
 
 An independently operated compatible Review Studio backend is required for live work. Package loading and the offline example need no service. Create a client with your assigned personal token:
 

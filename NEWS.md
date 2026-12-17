@@ -1,4 +1,7 @@
-# revstudR 0.0.0.9002
+# revstudR 0.1.0
+
+* Exclude website-only assets from the source archive and retain complete
+  API signatures in the PDF manual.
 
 * Renamed the package from reviewStudioR to revstudR, in line with the CTTIR
   package naming convention. Function names, the API and the Review Studio
