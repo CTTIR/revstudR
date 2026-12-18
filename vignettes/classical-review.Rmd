@@ -7,7 +7,7 @@ vignette: >
   %\VignetteEncoding{UTF-8}
 ---
 
-This article uses a **fictional gait-training review**. Offline values are labelled teaching fixtures. The live acceptance scripts reconstruct the complete graph over HTTP with three separately assigned accounts; they test software separation, not human research quality.
+The workflow is illustrated using a **fictional gait-training review**. Values used offline are labelled as teaching fixtures. The live acceptance scripts reconstruct the complete graph over HTTP with three separately assigned accounts; they test software separation, not human research quality.
 
 A protocol separates the clinical question from the discovery question. It names every source and exclusion code before screening.
 

@@ -7,7 +7,7 @@ vignette: >
   %\VignetteEncoding{UTF-8}
 ---
 
-The R package is independent of the service installation. Use a compatible Review Studio backend provided by your research team. The service owns private SQLite databases, original documents and account digests; no R library is mounted into it.
+The R package is independent of the service installation. Use a compatible Review Studio backend provided by your research team. The private SQLite databases, original documents and account digests are maintained by the service. No R library is mounted into the service.
 
 ```{r, eval=FALSE}
 client <- revstudR::rs_connect(
@@ -38,7 +38,7 @@ For a new host, verify loopback publishing, non-root UID 10001, read-only contai
 
 Pause service writes and worker dispatch before a consistent cross-project backup. Run the backend's tools/backup.py backup against the data volume, then restore to a fresh directory/volume with tools/backup.py restore. Preserve original documents and accounts separately. Check restored event heads before switching storage. Do not use down --volumes on a production deployment.
 
-PDF uploads retain original bytes, hashes and immutable parser indexes. Inspect the rendered page alongside its indexed lines or cells. OCR and missing-text states remain visible. Exact anchors include asset, page, anchor ID and excerpt. For unsupported images or ambiguous OCR, record a manual source location and exact excerpt. A missing value in supplied pages does not mean the whole document lacks it.
+PDF uploads retain original bytes, hashes and immutable parser indexes. Inspect the rendered page alongside its indexed lines or cells. OCR and missing-text states remain visible. Exact anchors include asset, page, anchor ID and excerpt. For unsupported images or ambiguous OCR, record a manual source location and exact excerpt. The absence of a value on the supplied pages does not establish its absence from the complete document.
 
 ```{r, eval=FALSE}
 job <- revstudR::rs_assist(client, pid, task = "extract",

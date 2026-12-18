@@ -7,7 +7,7 @@ vignette: >
   %\VignetteEncoding{UTF-8}
 ---
 
-The Recursive Saturation Review (RSR) shares the source provenance, two role decisions and study linkage of the classical workflow. The difference is the registered expansion policy. This is a methods proposal and software implementation; it does not establish exhaustive retrieval or empirical superiority.
+The Recursive Saturation Review (RSR) shares the source provenance, two role decisions and study linkage of the classical workflow. The two workflows differ with respect to the registered expansion policy. This is a methods proposal and software implementation; it does not establish exhaustive retrieval or empirical superiority.
 
 ```{r}
 spec <- revstudR::rs_protocol("Fictional gait training", mode = "rsr",
@@ -43,6 +43,6 @@ These are deterministic fixture results checked by the unchanged independent HTT
 
 Every earlier wave must resolve inspections, screening and linkage before later expansion. Lists distinguish pending, inspected, confirmed_empty and irretrievable. A missing list is not an empty list. A resource limit leaves outstanding work and requires truncated closure.
 
-Benchmark payloads distinguish the known-set denominator, held-out denominator, unavailable time and measured zero. First-pass and observed corpus counts are descriptive within the captured graph. Review-edge ablation removes only recorded review-component paths. No unseen universe is inferred.
+Benchmark payloads distinguish the known-set denominator, held-out denominator, unavailable time and measured zero. Both the first-pass counts and the observed corpus counts describe only the captured graph. Review-edge ablation removes only recorded review-component paths. No unseen universe is inferred.
 
 For an automated example, set review_process = "automated_demonstration". The workbench labels it as a computational demonstration. Separate service accounts and repeated computations do not become independent human appraisal.
