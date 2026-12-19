@@ -46,4 +46,4 @@ Closure distinguishes complete, documented gaps and truncation. An observed netw
 
 Live operations bind to an observed revision. A stale revision raises rs_conflict; a write timeout preserves its request ID and reports an uncertain outcome. Refresh, review changes and deliberately reconcile before resubmitting.
 
-See the [contract](CONTRACT.md), [workflow index](development/ACTION-INDEX.md), package articles and [verification matrix](development/TEST-MATRIX.md). Source PDFs, credentials and clinical corpora are excluded from this repository.
+See the [contract](CONTRACT.md), [workflow index](https://github.com/CTTIR/revstudR/blob/main/development/ACTION-INDEX.md), package articles and [verification matrix](https://github.com/CTTIR/revstudR/blob/main/development/TEST-MATRIX.md). Source PDFs, credentials and clinical corpora are excluded from this repository.
