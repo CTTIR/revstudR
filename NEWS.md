@@ -1,5 +1,8 @@
 # revstudR 0.1.0
 
+* Aligned the hex logo colours with scimapR, replaced the favicons that still
+  carried the former package name and added the logo to the vignettes.
+
 * Exclude website-only assets from the source archive and retain complete
   API signatures in the PDF manual.
 
