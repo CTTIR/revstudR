@@ -1,11 +1,14 @@
 ---
 title: "Recursive citation discovery and its stopping rule"
+author: "R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Recursive citation discovery and its stopping rule}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
+
+The Zenodo DOI `10.5281/zenodo.25522732` is reserved for `revstudR` and will resolve after publication.
 
 The Recursive Saturation Review (RSR) shares the source provenance, two role decisions and study linkage of the classical workflow. The two workflows differ with respect to the registered expansion policy. This is a methods proposal and software implementation; it does not establish exhaustive retrieval or empirical superiority.
 

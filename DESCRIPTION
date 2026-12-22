@@ -3,7 +3,8 @@ Type: Package
 Title: Auditable Classical and Recursive Evidence Review Workflows
 Version: 0.1.0
 Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-    role = c("aut", "cre", "cph"))
+    role = c("aut", "cre", "cph"),
+    comment = c(ORCID = "0000-0001-8006-9742"))
 Description: Provides an authenticated client and an optional native 'Shiny'
     workbench for the Review Studio service. Classical and recursive citation
     workflows retain source occurrences, independent role decisions, study

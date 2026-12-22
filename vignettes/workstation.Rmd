@@ -1,11 +1,14 @@
 ---
 title: "Workstation, evidence and service operations"
+author: "R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Workstation, evidence and service operations}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
+
+The Zenodo DOI `10.5281/zenodo.25522732` is reserved for `revstudR` and will resolve after publication.
 
 The R package is independent of the service installation. Use a compatible Review Studio backend provided by your research team. The private SQLite databases, original documents and account digests are maintained by the service. No R library is mounted into the service.
 

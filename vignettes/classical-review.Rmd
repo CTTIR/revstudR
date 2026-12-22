@@ -1,11 +1,14 @@
 ---
 title: "A classical review with explicit provenance"
+author: "R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{A classical review with explicit provenance}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
+
+The Zenodo DOI `10.5281/zenodo.25522732` is reserved for `revstudR` and will resolve after publication.
 
 The workflow is illustrated using a **fictional gait-training review**. Values used offline are labelled as teaching fixtures. The live acceptance scripts reconstruct the complete graph over HTTP with three separately assigned accounts; they test software separation, not human research quality.
 

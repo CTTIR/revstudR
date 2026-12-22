@@ -1,5 +1,7 @@
 # revstudR <img src="man/figures/logo.png" align="right" width="150" alt="revstudR hex: connected source documents" />
 
+The Zenodo DOI `10.5281/zenodo.25522732` is reserved for `revstudR` and will resolve after publication.
+
 An R client and native Shiny workbench for auditable classical and recursive evidence reviews. Review Studio owns the corpus, scientific rules, account permissions and event history. R preserves typed snapshots and provides the same explicit operations to scripts and reviewers.
 
 This is a development release. Synthetic verification demonstrates software behaviour; clinical retrieval performance, extraction accuracy and reviewer time savings require separate empirical assessment.
